@@ -61,7 +61,7 @@ window.PROJECTS = [
         key: 'real-estate-leads',
         name: 'Real Estate Lead Automation',
         type: 'auto',
-        img: '../images/Real-estate-lead-generation.png',
+        img: 'images/Real-estate-lead-generation.png',
         problem: 'Agencies handled property inquiries by hand, so leads waited until someone had time. Replies were drafted manually and varied in quality. Inquiries arriving after hours often got no answer for a day, which cost interested buyers.',
         solution: 'A Google Form feeds an n8n webhook that logs the lead, drafts a tailored reply with AI from budget, purpose and location, and sends it to Slack for approval. If nobody acts in 10 minutes it auto-approves and emails the lead.',
         steps: ['Lead submits the Google Form; Apps Script calls the n8n webhook.', 'Lead is logged and AI drafts the reply.', 'Draft goes to Slack for human approval.', 'After 10 minutes with no action, it auto-sends via Gmail.'],
